@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cat Black</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0B0B0B;
+  color: #F5F5F5;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid #1F1F1F;
+}
+
+.logo {
+  font-size: 22px;
+  letter-spacing: 4px;
+}
+
+nav a {
+  color: #F5F5F5;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #00E5FF;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+}
+
+.btn {
+  background: #00E5FF;
+  color: black;
+  padding: 12px 25px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+/* PRODUCTOS */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  background: #1F1F1F;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+.price {
+  color: #00E5FF;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #1F1F1F;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CAT BLACK</div>
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#productos">Tienda</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>CAT BLACK</h1>
+  <p>No es ropa. Es presencia.</p>
+  <a href="#productos" class="btn">Ver colección</a>
+</section>
+
+<section id="productos" class="products">
+
+  <div class="card">
+    <h3>Remera Shadow</h3>
+    <p class="price">$10.000</p>
+    <a class="btn" href="https://wa.me/+54 9 2942 65-7928" target="_blank">Comprar</a>
+  </div>
+
+  <div class="card">
+    <h3>Mochila Eclipse</h3>
+    <p class="price">$25.000</p>
+    <a class="btn" href="https://wa.me/+54 9 2942 65-7928" target="_blank">Comprar</a>
+  </div>
+
+  <div class="card">
+    <h3>Billetera Dark</h3>
+    <p class="price">$8.000</p>
+    <a class="btn" href="https://wa.me/+54 9 2942 65-7928" target="_blank">Comprar</a>
+  </div>
+
+</section>
+
+<section id="contacto" style="text-align:center; padding:40px;">
+  <h2>Contacto</h2>
+  <p>Comprá directo por WhatsApp</p>
+  <a class="btn" href="https://wa.me/+54 9 2942 65-7928" target="_blank">Escribinos</a>
+</section>
+
+<footer>
+  <p>© Cat Black</p>
+</footer>
+
+</body>
+</html>
